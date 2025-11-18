@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<bean id="virat" class="com.tns.dependencyInjection.Student">
+	 <property name="sid" value="18"/>
+	 <property name="sname" value="Virat"/>
+	 <property name="city" value="Delhi"/>
+</bean>
+
+<bean id="rohit" class="com.tns.dependencyInjection.Student">
+	 <property name="sid" value="45"/>
+	 <property name="sname" value="Rohit"/>
+	 <property name="city" value="mumbai"/>
+</bean>
+
+<bean id="dhoni" class="com.tns.dependencyInjection.Student1">
+	 <constructor-arg name="sid" value="7"/>
+	 <constructor-arg name="sname" value="Dhoni"/>
+	 <constructor-arg name="city" value="Ranchi"/>
+</bean>
+
+<bean id="sachin" class="com.tns.dependencyInjection.Student1">
+	 <constructor-arg name="sid" value="10"/>
+	 <constructor-arg name="sname" value="sachin"/>
+	  <constructor-arg name="city" value="mumbai"/>
+</bean>
+
+
+
+
+</beans>
